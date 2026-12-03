@@ -1,16 +1,15 @@
-## Hi there 👋
+# Adam Blutrich
 
-<!--
-**adamblutrich/adamblutrich** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of AJB Systems. Based in Toronto, Canada.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **AJB Systems** (https://ajbsystems.co/): a Toronto software studio that publishes free apps, tools and calculators. No accounts, no payments.
+  - **Korvek** (https://korvek.co/): a free time-money calculator.
+  - **WildWatch** (https://wildwatch.ca/): an AJB Systems product.
+- **Northern Lights Project** (https://northernlightsproject.com/): a student-led volunteer project in planning, aiming to provide UVC water bottles to students at one school in a First Nations community under a long-term drinking-water advisory, once a school agrees. No school has been confirmed yet.
+- **Ritual & Wellness** (https://ritualandwellness.com/): a one-time personal giving initiative about clearing out what I no longer need and giving it away.
+
+## Contact
+
+adam@clearliving.health
