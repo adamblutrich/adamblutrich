@@ -2,7 +2,7 @@
 
 Adam Blutrich is the founder of [AJB Systems](https://ajbsystems.xyz/), an independent software studio based in Canada.
 
-![Free tools](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fadamblutrich%2Fajb-tools%2Fmain%2Fdata%2Ftools.json&query=%24.count&label=free%20tools&color=111827) ![Price](https://img.shields.io/badge/price-free-16a34a) ![Accounts](https://img.shields.io/badge/accounts-none-2563eb)
+![Price](https://img.shields.io/badge/price-free-16a34a) ![Accounts](https://img.shields.io/badge/accounts-none-2563eb)
 
 AJB Systems publishes free browser-based apps, tools and calculators. No account or payment is required.
 
